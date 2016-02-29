@@ -1,4 +1,4 @@
-为了让 uliweb.contrib.auth 里定义的 user 和 usergroup 表具备多种认证方式的扩展性,目前已经为这两个表加上了相关的字段,详细情况见相关的 [model定义](https://github.com/limodou/uliweb/blob/master/uliweb/contrib/auth/models.py)
+为了让 uliweb.contrib.auth 里定义的 user 和 usergroup 表同时具备多种认证方式的扩展性,目前已经为这两个表加上了相关的字段,详细情况见相关的 [model定义](https://github.com/limodou/uliweb/blob/master/uliweb/contrib/auth/models.py)
 这样可以让多种认证方式并存, 如同时支持本站注册,ldap,sns帐号登入等等
 
 ### 增加新的 auth_type
