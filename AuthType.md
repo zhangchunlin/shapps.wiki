@@ -19,3 +19,5 @@ ALTER TABLE "usergroup"
   ADD COLUMN auth_type integer;
 update "usergroup" set auth_type=100;
 ```
+
+这样可以加上 auth_type 相关的字段,然后设上值,为之后同时支持多种认证方式做准备
